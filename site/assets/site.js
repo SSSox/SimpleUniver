@@ -152,13 +152,18 @@
     }
 
     function renderBrowser() {
-        var ext = extension();
+        var ext = extension(), current = browserStore();
         $$('.browser').forEach(function (card) {
             var store = card.getAttribute('data-store');
+            // The visitor's own browser leads: its card is outlined and keeps the one filled button.
+            var mine = store === current;
+            card.classList.toggle('is-current', mine);
+            $('[data-part=current]', card).hidden = !mine;
             var url = storeUrl(store, ext.stores[store]) || (store === 'firefox' && ext.xpi ? ext.xpi.url : null);
             $('[data-part=pending]', card).hidden = !!url;
             var install = $('[data-part=install]', card);
             install.hidden = !url;
+            install.classList.toggle('button-primary', mine || !current);
             if (url) install.href = url; else install.removeAttribute('href');
         });
         $('#ext-manual').hidden = !ext.zip;

@@ -249,25 +249,25 @@
       <div class="browsers">
         <article class="browser" data-store="chrome">
           <svg class="browser-icon" aria-hidden="true"><use href="#i-chrome"/></svg>
-          <div class="browser-text"><h4>Google Chrome</h4><span class="browser-store" data-t="storeChrome">Chrome Web Store</span></div>
+          <div class="browser-text"><h4>Chrome</h4><span class="browser-current" data-part="current" data-t="extCurrent" hidden>Ваш браузер</span><span class="browser-store" data-t="storeChrome">Chrome Web Store</span></div>
           <span class="status" data-part="pending" data-t="extPending">Готовится к публикации</span>
-          <a class="button button-primary" data-part="install" hidden><span data-t="extInstall">Установить</span></a>
+          <a class="button button-primary" data-part="install" hidden><span data-t="extInstall">Установить из магазина</span></a>
         </article>
         <article class="browser" data-store="edge">
           <svg class="browser-icon" aria-hidden="true"><use href="#i-edge"/></svg>
-          <div class="browser-text"><h4>Microsoft Edge</h4><span class="browser-store" data-t="storeEdge">Надстройки Microsoft Edge</span></div>
+          <div class="browser-text"><h4>Edge</h4><span class="browser-current" data-part="current" data-t="extCurrent" hidden>Ваш браузер</span><span class="browser-store" data-t="storeEdge">Надстройки Microsoft Edge</span></div>
           <span class="status" data-part="pending" data-t="extPending">Готовится к публикации</span>
-          <a class="button button-primary" data-part="install" hidden><span data-t="extInstall">Установить</span></a>
+          <a class="button button-primary" data-part="install" hidden><span data-t="extInstall">Установить из магазина</span></a>
         </article>
         <article class="browser" data-store="firefox">
           <svg class="browser-icon" aria-hidden="true"><use href="#i-firefox"/></svg>
-          <div class="browser-text"><h4>Mozilla Firefox</h4><span class="browser-store" data-t="storeFirefox">Firefox Add-ons</span></div>
+          <div class="browser-text"><h4>Firefox</h4><span class="browser-current" data-part="current" data-t="extCurrent" hidden>Ваш браузер</span><span class="browser-store" data-t="storeFirefox">Firefox Add-ons</span></div>
           <span class="status" data-part="pending" data-t="extPending">Готовится к публикации</span>
-          <a class="button button-primary" data-part="install" hidden><span data-t="extInstall">Установить</span></a>
+          <a class="button button-primary" data-part="install" hidden><span data-t="extInstall">Установить из магазина</span></a>
         </article>
       </div>
       <div class="manual" id="ext-manual" hidden>
-        <h4 data-t="extManualTitle">Установить из архива, пока расширения нет в магазине</h4>
+        <h4 data-t="extManualTitle">Без магазина: установка из архива</h4>
         <ol class="steps">
           <li data-t="extManual1">Скачайте ZIP и распакуйте его в папку, которую не будете удалять.</li>
           <li data-t="extManual2">Откройте chrome://extensions (в Edge: edge://extensions) и включите режим разработчика.</li>
@@ -277,7 +277,7 @@
           <a class="button" id="ext-zip"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span data-t="extDownloadZip">Скачать ZIP для Chrome и Edge</span></a>
           <span class="file-size" id="ext-zip-size"></span>
         </div>
-        <p class="hint" data-t="extManualNote">Так установленное расширение само не обновляется. Firefox ставит только подписанные расширения, поэтому для него ждите версию в Firefox Add-ons.</p>
+        <p class="hint" data-t="extManualNote">Так установленное расширение само не обновляется. Firefox ставит только подписанные расширения, поэтому в Firefox ставьте его из Firefox Add-ons.</p>
       </div>
       <p class="note" data-t="extAuto">Уведомление о прочтении и соглашение сайта расширение подтверждает само, один раз. Это выключается в его настройках.</p>
       <p class="release"><a href="privacy/" data-t="extPrivacy">Политика конфиденциальности расширения</a></p>
